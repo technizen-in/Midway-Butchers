@@ -1,0 +1,1536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Midway Butchers | South Innisfail</title>
+<meta name="description" content="Midway Butchers in South Innisfail, Queensland — quality meat, chicken and mutton for local families and the community.">
+
+<style>
+:root{
+  --red:#8d211f;
+  --red-dark:#5f1415;
+  --cream:#f8f3ea;
+  --gold:#c89b52;
+  --dark:#1d1b19;
+  --muted:#6c6761;
+  --white:#fff;
+  --border:#e7dfd4;
+  --shadow:0 18px 50px rgba(55,30,20,.12);
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+html{scroll-behavior:smooth}
+
+body{
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--dark);
+  background:#fff;
+  line-height:1.6;
+}
+
+a{text-decoration:none;color:inherit}
+
+img{
+  width:100%;
+  display:block;
+  object-fit:cover;
+}
+
+.container{
+  width:min(1160px,92%);
+  margin:auto;
+}
+
+/* TOP BAR */
+.topbar{
+  background:var(--dark);
+  color:#fff;
+  font-size:13px;
+  padding:9px 0;
+}
+
+.topbar-inner{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+}
+
+.topbar a{
+  color:#fff;
+  font-weight:700;
+}
+
+/* NAV */
+nav{
+  background:#fff;
+  position:sticky;
+  top:0;
+  z-index:1000;
+  border-bottom:1px solid var(--border);
+}
+
+.nav-inner{
+  min-height:82px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:30px;
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:13px;
+}
+
+.logo-mark{
+  width:48px;
+  height:48px;
+  border-radius:8px;
+  background:var(--red);
+  color:#fff;
+  display:grid;
+  place-items:center;
+  font-weight:900;
+  font-size:18px;
+}
+
+.logo strong{
+  display:block;
+  font-size:19px;
+  color:var(--dark);
+}
+
+.logo span{
+  display:block;
+  color:var(--muted);
+  font-size:10px;
+  text-transform:uppercase;
+  letter-spacing:1.7px;
+}
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:27px;
+}
+
+.nav-links a{
+  font-size:14px;
+  font-weight:700;
+}
+
+.nav-links a:hover{
+  color:var(--red);
+}
+
+.nav-btn{
+  background:var(--red);
+  color:#fff!important;
+  padding:12px 19px;
+  border-radius:5px;
+}
+
+/* HERO */
+.hero{
+  min-height:690px;
+  display:flex;
+  align-items:center;
+  position:relative;
+  background:
+    linear-gradient(90deg,rgba(20,12,9,.88),rgba(20,12,9,.63) 50%,rgba(20,12,9,.18)),
+    url("https://images.unsplash.com/photo-1603048297172-c92544798d5a?auto=format&fit=crop&w=1800&q=85")
+    center/cover;
+}
+
+.hero-content{
+  max-width:700px;
+  color:#fff;
+  padding:100px 0;
+}
+
+.eyebrow{
+  display:inline-block;
+  border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.08);
+  padding:8px 14px;
+  border-radius:4px;
+  font-size:11px;
+  text-transform:uppercase;
+  letter-spacing:2px;
+  font-weight:800;
+  margin-bottom:22px;
+}
+
+.hero h1{
+  font-family:Georgia,serif;
+  font-size:clamp(46px,7vw,78px);
+  line-height:1;
+  letter-spacing:-2px;
+  margin-bottom:24px;
+}
+
+.hero p{
+  font-size:19px;
+  color:#f3eee8;
+  max-width:610px;
+  margin-bottom:32px;
+}
+
+.hero-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+}
+
+.btn{
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  padding:14px 22px;
+  border-radius:5px;
+  font-size:14px;
+  font-weight:800;
+  transition:.25s;
+}
+
+.btn:hover{
+  transform:translateY(-2px);
+}
+
+.btn-red{
+  background:var(--red);
+  color:#fff;
+}
+
+.btn-white{
+  background:#fff;
+  color:var(--dark);
+}
+
+/* INTRO */
+.intro{
+  padding:105px 0;
+  background:var(--cream);
+}
+
+.intro-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:70px;
+  align-items:center;
+}
+
+.section-label{
+  color:var(--red);
+  text-transform:uppercase;
+  letter-spacing:2px;
+  font-size:11px;
+  font-weight:900;
+  margin-bottom:13px;
+}
+
+h2{
+  font-family:Georgia,serif;
+  color:var(--dark);
+  font-size:clamp(34px,4.5vw,52px);
+  line-height:1.1;
+  letter-spacing:-1px;
+  margin-bottom:20px;
+}
+
+.intro p{
+  color:var(--muted);
+  font-size:17px;
+  margin-bottom:18px;
+}
+
+.image-wrap{
+  border-radius:5px;
+  overflow:hidden;
+  box-shadow:var(--shadow);
+}
+
+.image-wrap img{
+  height:450px;
+}
+
+/* PRODUCTS */
+.products{
+  padding:100px 0;
+}
+
+.section-head{
+  text-align:center;
+  max-width:700px;
+  margin:0 auto 50px;
+}
+
+.section-head p{
+  color:var(--muted);
+}
+
+.product-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+}
+
+.product-card{
+  background:#fff;
+  border:1px solid var(--border);
+  overflow:hidden;
+  border-radius:5px;
+  transition:.25s;
+}
+
+.product-card:hover{
+  transform:translateY(-5px);
+  box-shadow:var(--shadow);
+}
+
+.product-card img{
+  height:245px;
+}
+
+.product-content{
+  padding:27px;
+}
+
+.product-content h3{
+  font-family:Georgia,serif;
+  font-size:24px;
+  margin-bottom:9px;
+}
+
+.product-content p{
+  color:var(--muted);
+  font-size:14px;
+}
+
+/* QUALITY */
+.quality{
+  background:var(--dark);
+  color:#fff;
+  padding:100px 0;
+}
+
+.quality-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:65px;
+  align-items:center;
+}
+
+.quality h2{
+  color:#fff;
+}
+
+.quality-copy p{
+  color:#d2cbc5;
+  margin-bottom:20px;
+  font-size:16px;
+}
+
+.quality-points{
+  display:grid;
+  gap:13px;
+  margin-top:27px;
+}
+
+.quality-point{
+  display:flex;
+  gap:14px;
+  align-items:center;
+  border:1px solid rgba(255,255,255,.12);
+  padding:15px 18px;
+  border-radius:5px;
+  background:rgba(255,255,255,.04);
+}
+
+.quality-icon{
+  width:32px;
+  height:32px;
+  border-radius:50%;
+  background:var(--gold);
+  color:var(--dark);
+  display:grid;
+  place-items:center;
+  font-weight:900;
+  flex:none;
+}
+
+.quality-image{
+  border-radius:5px;
+  overflow:hidden;
+}
+
+.quality-image img{
+  height:460px;
+}
+
+/* LOCAL */
+.local{
+  padding:100px 0;
+  background:#fff;
+}
+
+.local-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+}
+
+.local-card{
+  padding:34px;
+  background:#faf7f2;
+  border:1px solid var(--border);
+  border-radius:5px;
+}
+
+.local-card:nth-child(2){
+  background:#f4e7d7;
+}
+
+.local-card:nth-child(3){
+  background:#f7eded;
+}
+
+.local-card h3{
+  font-family:Georgia,serif;
+  font-size:23px;
+  margin-bottom:10px;
+}
+
+.local-card p{
+  color:var(--muted);
+  font-size:14px;
+}
+
+/* CONTACT */
+.contact{
+  padding:100px 0;
+  background:var(--cream);
+}
+
+.contact-grid{
+  display:grid;
+  grid-template-columns:.85fr 1.15fr;
+  gap:40px;
+}
+
+.contact-box{
+  background:#fff;
+  padding:42px;
+  border-radius:5px;
+  border:1px solid var(--border);
+}
+
+.contact-box h2{
+  font-size:42px;
+}
+
+.contact-item{
+  display:flex;
+  gap:14px;
+  padding:17px 0;
+  border-bottom:1px solid var(--border);
+}
+
+.contact-item:last-child{
+  border-bottom:0;
+}
+
+.contact-icon{
+  width:40px;
+  height:40px;
+  background:#f6e8e5;
+  color:var(--red);
+  display:grid;
+  place-items:center;
+  border-radius:5px;
+  flex:none;
+}
+
+.contact-item strong{
+  display:block;
+  font-size:14px;
+}
+
+.contact-item span,
+.contact-item a{
+  color:var(--muted);
+  font-size:14px;
+}
+
+.map{
+  overflow:hidden;
+  border-radius:5px;
+  min-height:470px;
+  box-shadow:var(--shadow);
+}
+
+.map iframe{
+  width:100%;
+  height:100%;
+  min-height:470px;
+  border:0;
+}
+
+/* CTA */
+.cta{
+  padding:30px 0 100px;
+}
+
+.cta-box{
+  background:
+    linear-gradient(100deg,rgba(95,20,21,.97),rgba(141,33,31,.88)),
+    url("https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=1600&q=85")
+    center/cover;
+  padding:65px;
+  border-radius:5px;
+  color:#fff;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:30px;
+}
+
+.cta-box h2{
+  color:#fff;
+  margin-bottom:10px;
+}
+
+.cta-box p{
+  color:#f4dddd;
+  max-width:650px;
+}
+
+/* TECHNIZEN */
+.tech-promo{
+  padding:100px 0;
+  background:#f1eee8;
+}
+
+.promo-box{
+  background:#fff;
+  border:1px solid #ded8ce;
+  border-radius:5px;
+  padding:55px;
+  box-shadow:0 18px 60px rgba(0,0,0,.06);
+}
+
+.promo-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:35px;
+}
+
+.promo-label{
+  color:var(--red);
+  font-weight:900;
+  font-size:12px;
+  letter-spacing:2px;
+}
+
+.promo-box h2{
+  max-width:730px;
+  margin-top:8px;
+}
+
+.promo-price{
+  background:var(--dark);
+  color:#fff;
+  padding:20px 25px;
+  min-width:190px;
+  text-align:center;
+  border-radius:5px;
+}
+
+.promo-price strong{
+  display:block;
+  font-size:28px;
+}
+
+.promo-price span{
+  font-size:11px;
+  color:#cfc8c2;
+}
+
+.promo-copy{
+  color:var(--muted);
+  max-width:850px;
+  margin:28px 0 25px;
+}
+
+.benefits{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:10px;
+  margin:25px 0;
+}
+
+.benefit{
+  padding:13px 15px;
+  background:#f6f5f2;
+  border-radius:4px;
+  font-size:13px;
+  font-weight:700;
+  color:#3e3b38;
+}
+
+.promo-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:28px;
+}
+
+.btn-dark{
+  background:var(--dark);
+  color:#fff;
+}
+
+.btn-gold{
+  background:var(--gold);
+  color:#fff;
+}
+
+.btn-outline{
+  background:#fff;
+  border:1px solid #ccc5bb;
+  color:var(--dark);
+}
+
+/* FOOTER */
+footer{
+  background:#171514;
+  color:#d9d3ce;
+  padding:65px 0 0;
+}
+
+.footer-grid{
+  display:grid;
+  grid-template-columns:1.4fr 1fr 1fr;
+  gap:50px;
+  padding-bottom:50px;
+}
+
+footer h3{
+  color:#fff;
+  margin-bottom:15px;
+}
+
+footer p{
+  color:#aaa29b;
+  font-size:14px;
+  max-width:420px;
+}
+
+.footer-links{
+  display:grid;
+  gap:9px;
+}
+
+.footer-links a{
+  color:#aaa29b;
+  font-size:14px;
+}
+
+.footer-links a:hover{
+  color:#fff;
+}
+
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);
+  text-align:center;
+  padding:25px 15px 30px;
+  color:#8f8882;
+  font-size:13px;
+}
+
+.footer-bottom a{
+  color:#fff;
+  font-weight:700;
+}
+
+/* WHATSAPP */
+.whatsapp{
+  position:fixed;
+  right:22px;
+  bottom:22px;
+  width:58px;
+  height:58px;
+  border-radius:50%;
+  background:#25D366;
+  color:#fff;
+  display:grid;
+  place-items:center;
+  font-size:25px;
+  z-index:1500;
+  box-shadow:0 10px 30px rgba(0,0,0,.22);
+}
+
+/* POPUP */
+.popup-overlay{
+  position:fixed;
+  inset:0;
+  z-index:3000;
+  background:rgba(15,10,8,.76);
+  backdrop-filter:blur(6px);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+}
+
+.popup{
+  width:min(550px,100%);
+  background:#fff;
+  padding:42px;
+  border-radius:7px;
+  text-align:center;
+  box-shadow:0 30px 100px rgba(0,0,0,.35);
+}
+
+.popup-logo{
+  width:60px;
+  height:60px;
+  margin:0 auto 18px;
+  background:var(--red);
+  color:#fff;
+  display:grid;
+  place-items:center;
+  border-radius:7px;
+  font-weight:900;
+}
+
+.popup h2{
+  font-size:30px;
+}
+
+.popup p{
+  color:var(--muted);
+  font-size:14px;
+  margin:15px 0 22px;
+}
+
+.popup p a{
+  color:var(--red);
+  font-weight:800;
+}
+
+.popup .btn{
+  width:100%;
+  border:0;
+  cursor:pointer;
+}
+
+/* RESPONSIVE */
+@media(max-width:850px){
+  .nav-links{display:none}
+
+  .intro-grid,
+  .quality-grid,
+  .contact-grid{
+    grid-template-columns:1fr;
+  }
+
+  .product-grid,
+  .local-grid{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .cta-box{
+    flex-direction:column;
+    align-items:flex-start;
+    padding:45px 30px;
+  }
+
+  .promo-top{
+    flex-direction:column;
+  }
+
+  .benefits{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .footer-grid{
+    grid-template-columns:1fr 1fr;
+  }
+}
+
+@media(max-width:600px){
+  .topbar-inner{
+    justify-content:center;
+    text-align:center;
+  }
+
+  .topbar-inner span{display:none}
+
+  .hero{
+    min-height:650px;
+  }
+
+  .hero-content{
+    padding:75px 0;
+  }
+
+  .hero h1{
+    font-size:48px;
+  }
+
+  .hero p{
+    font-size:16px;
+  }
+
+  .intro,
+  .products,
+  .quality,
+  .local,
+  .contact,
+  .tech-promo{
+    padding:70px 0;
+  }
+
+  .product-grid,
+  .local-grid,
+  .benefits,
+  .footer-grid{
+    grid-template-columns:1fr;
+  }
+
+  .image-wrap img,
+  .quality-image img{
+    height:330px;
+  }
+
+  .contact-box{
+    padding:30px;
+  }
+
+  .promo-box{
+    padding:32px 22px;
+  }
+
+  .promo-price{
+    width:100%;
+  }
+
+  .promo-actions{
+    flex-direction:column;
+  }
+
+  .promo-actions .btn{
+    width:100%;
+  }
+
+  .popup{
+    padding:30px 22px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- TECHNIZEN POPUP -->
+<div class="popup-overlay" id="techPopup">
+  <div class="popup">
+
+    <div class="popup-logo">TZ</div>
+
+    <h2>Sample Website Concept</h2>
+
+    <p>
+      This website is a sample concept developed by
+      <strong>Technizen Solutions</strong>.
+      All rights reserved to Technizen Solutions.
+      <br><br>
+      Want a professional website like this for your business?
+      Visit
+      <a href="https://technizen.com.au/" target="_blank">technizen.com.au</a>
+      or explore our website packages.
+      <br><br>
+      WhatsApp:
+      <a href="https://wa.me/61342361236" target="_blank">
+        +61 3 4236 1236
+      </a>
+    </p>
+
+    <a
+      class="btn btn-dark"
+      href="javascript:void(0)"
+      onclick="document.getElementById('techPopup').style.display='none'">
+      Continue to Website
+    </a>
+
+  </div>
+</div>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="container topbar-inner">
+    <span>South Innisfail · Queensland</span>
+
+    <a href="tel:+61740611688">
+      Call Midway Butchers · (07) 4061 1688
+    </a>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="container nav-inner">
+
+    <a href="#" class="logo">
+      <div class="logo-mark">MB</div>
+
+      <div>
+        <strong>Midway Butchers</strong>
+        <span>South Innisfail</span>
+      </div>
+    </a>
+
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#products">Our Range</a>
+      <a href="#quality">Quality</a>
+      <a href="#contact">Contact</a>
+
+      <a
+        class="nav-btn"
+        href="tel:+61740611688">
+        Call Us
+      </a>
+    </div>
+
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+
+  <div class="container">
+    <div class="hero-content">
+
+      <div class="eyebrow">
+        Local Butcher · South Innisfail
+      </div>
+
+      <h1>
+        Good meat.<br>
+        Done properly.
+      </h1>
+
+      <p>
+        Your local destination for quality chicken, mutton and
+        everyday meat essentials in South Innisfail.
+      </p>
+
+      <div class="hero-actions">
+
+        <a
+          class="btn btn-red"
+          href="#products">
+          Explore Our Range
+        </a>
+
+        <a
+          class="btn btn-white"
+          href="tel:+61740611688">
+          (07) 4061 1688
+        </a>
+
+      </div>
+
+    </div>
+  </div>
+
+</header>
+
+<!-- ABOUT -->
+<section class="intro" id="about">
+
+  <div class="container intro-grid">
+
+    <div>
+
+      <div class="section-label">
+        About Midway
+      </div>
+
+      <h2>
+        Your local stop for quality meat.
+      </h2>
+
+      <p>
+        Midway Butchers is located on Mourilyan Road in South
+        Innisfail, serving local customers looking for quality
+        meat and everyday essentials.
+      </p>
+
+      <p>
+        From chicken and mutton to other meat options, the focus
+        is simple — good products, friendly local service and a
+        convenient place to shop.
+      </p>
+
+      <a
+        class="btn btn-red"
+        href="#contact">
+        Visit the Shop
+      </a>
+
+    </div>
+
+    <div class="image-wrap">
+
+      <img
+        src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=1200&q=85"
+        alt="Fresh meat at a butcher shop">
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- PRODUCTS -->
+<section class="products" id="products">
+
+  <div class="container">
+
+    <div class="section-head">
+
+      <div class="section-label">
+        Our Range
+      </div>
+
+      <h2>
+        Quality for everyday cooking.
+      </h2>
+
+      <p>
+        A simple range of meat options for family meals,
+        weekend cooking and everything in between.
+      </p>
+
+    </div>
+
+    <div class="product-grid">
+
+      <div class="product-card">
+
+        <img
+          src="https://images.unsplash.com/photo-1604503468506-a8da13d82791?auto=format&fit=crop&w=1000&q=85"
+          alt="Fresh chicken">
+
+        <div class="product-content">
+
+          <h3>Chicken</h3>
+
+          <p>
+            Fresh chicken options for quick weekday meals,
+            family dinners and your favourite recipes.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="product-card">
+
+        <img
+          src="https://images.unsplash.com/photo-1603048297172-c92544798d5a?auto=format&fit=crop&w=1000&q=85"
+          alt="Fresh meat">
+
+        <div class="product-content">
+
+          <h3>Mutton</h3>
+
+          <p>
+            Rich and flavoursome meat suited to curries,
+            roasts and slow-cooked family favourites.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="product-card">
+
+        <img
+          src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1000&q=85"
+          alt="Prepared meat">
+
+        <div class="product-content">
+
+          <h3>Everyday Favourites</h3>
+
+          <p>
+            Practical meat choices for home cooking,
+            barbecues, gatherings and weekend meals.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- QUALITY -->
+<section class="quality" id="quality">
+
+  <div class="container quality-grid">
+
+    <div class="quality-copy">
+
+      <div
+        class="section-label"
+        style="color:#d6ad67;">
+        The Local Difference
+      </div>
+
+      <h2>
+        Simple food starts with good ingredients.
+      </h2>
+
+      <p>
+        Whether you're preparing a family dinner or getting ready
+        for a weekend barbecue, choosing good quality meat makes
+        all the difference.
+      </p>
+
+      <p>
+        Midway Butchers provides a convenient local option for
+        customers in South Innisfail and the surrounding area.
+      </p>
+
+      <div class="quality-points">
+
+        <div class="quality-point">
+          <div class="quality-icon">✓</div>
+          <span>Local South Innisfail butcher</span>
+        </div>
+
+        <div class="quality-point">
+          <div class="quality-icon">✓</div>
+          <span>Chicken and mutton available</span>
+        </div>
+
+        <div class="quality-point">
+          <div class="quality-icon">✓</div>
+          <span>Convenient Mourilyan Road location</span>
+        </div>
+
+        <div class="quality-point">
+          <div class="quality-icon">✓</div>
+          <span>Friendly local service</span>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="quality-image">
+
+      <img
+        src="https://images.unsplash.com/photo-1588347818036-558601350947?auto=format&fit=crop&w=1200&q=85"
+        alt="Butcher preparing fresh meat">
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- LOCAL -->
+<section class="local">
+
+  <div class="container">
+
+    <div class="section-head">
+
+      <div class="section-label">
+        Made for Local Life
+      </div>
+
+      <h2>
+        From the butcher to your kitchen.
+      </h2>
+
+      <p>
+        Stock up for the week, prepare a family meal or get ready
+        for your next gathering.
+      </p>
+
+    </div>
+
+    <div class="local-grid">
+
+      <div class="local-card">
+
+        <h3>Family Meals</h3>
+
+        <p>
+          Choose meat for simple home-cooked dinners and meals
+          everyone can enjoy.
+        </p>
+
+      </div>
+
+      <div class="local-card">
+
+        <h3>Weekend Cooking</h3>
+
+        <p>
+          Make your weekends special with hearty meals,
+          slow cooking and barbecue favourites.
+        </p>
+
+      </div>
+
+      <div class="local-card">
+
+        <h3>Local Convenience</h3>
+
+        <p>
+          A convenient South Innisfail location for your regular
+          meat shopping needs.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+  <div class="container">
+
+    <div class="section-head">
+
+      <div class="section-label">
+        Find Us
+      </div>
+
+      <h2>
+        Come by Midway Butchers.
+      </h2>
+
+      <p>
+        Visit us on Mourilyan Road in South Innisfail.
+      </p>
+
+    </div>
+
+    <div class="contact-grid">
+
+      <div class="contact-box">
+
+        <h2>Contact</h2>
+
+        <div class="contact-item">
+
+          <div class="contact-icon">📍</div>
+
+          <div>
+            <strong>Address</strong>
+
+            <span>
+              150 Mourilyan Rd,
+              South Innisfail QLD 4860,
+              Australia
+            </span>
+          </div>
+
+        </div>
+
+        <div class="contact-item">
+
+          <div class="contact-icon">☎</div>
+
+          <div>
+            <strong>Phone</strong>
+
+            <a href="tel:+61740611688">
+              (07) 4061 1688
+            </a>
+          </div>
+
+        </div>
+
+        <div class="contact-item">
+
+          <div class="contact-icon">✉</div>
+
+          <div>
+            <strong>Email</strong>
+
+            <a href="mailto:admin@midwaybutchers.com.au">
+              admin@midwaybutchers.com.au
+            </a>
+          </div>
+
+        </div>
+
+        <div class="contact-item">
+
+          <div class="contact-icon">📍</div>
+
+          <div>
+            <strong>Location</strong>
+
+            <span>
+              South Innisfail · Queensland
+            </span>
+          </div>
+
+        </div>
+
+        <div style="margin-top:25px;">
+
+          <a
+            class="btn btn-red"
+            href="https://www.google.com/maps/search/?api=1&query=Midway+Butchers,+150+Mourilyan+Rd,+South+Innisfail+QLD+4860"
+            target="_blank">
+            Open in Google Maps
+          </a>
+
+        </div>
+
+      </div>
+
+      <div class="map">
+
+        <iframe
+          src="https://www.google.com/maps?q=Midway%20Butchers%2C%20150%20Mourilyan%20Rd%2C%20South%20Innisfail%20QLD%204860&output=embed"
+          loading="lazy"
+          allowfullscreen>
+        </iframe>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CTA -->
+<section class="cta">
+
+  <div class="container">
+
+    <div class="cta-box">
+
+      <div>
+
+        <h2>
+          Planning your next meal?
+        </h2>
+
+        <p>
+          Drop by Midway Butchers in South Innisfail and pick up
+          what you need for the kitchen.
+        </p>
+
+      </div>
+
+      <a
+        class="btn btn-white"
+        href="tel:+61740611688">
+        Call Midway Butchers
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- TECHNIZEN PROMO -->
+<section class="tech-promo">
+
+  <div class="container">
+
+    <div class="promo-box">
+
+      <div class="promo-top">
+
+        <div>
+
+          <div class="promo-label">
+            LOVE THIS WEBSITE?
+          </div>
+
+          <h2>
+            We Can Build A Similar Or Even Better Website For You.
+          </h2>
+
+        </div>
+
+        <div class="promo-price">
+          <strong>A$299</strong>
+          <span>Single page site · first year</span>
+        </div>
+
+      </div>
+
+      <p class="promo-copy">
+        Give your business a professional online presence with
+        your own custom domain like
+        <strong>yourbusiness.com.au</strong>.
+        Get a mobile-friendly website designed around your brand
+        and built to help customers find, trust and contact you.
+      </p>
+
+      <div class="benefits">
+
+        <div class="benefit">✓ Own custom domain</div>
+        <div class="benefit">✓ Brand protection</div>
+        <div class="benefit">✓ 24×7 online availability</div>
+        <div class="benefit">✓ Booking & enquiry management</div>
+        <div class="benefit">✓ Organic traffic & visibility</div>
+        <div class="benefit">✓ More customer enquiries</div>
+        <div class="benefit">✓ Professional credibility</div>
+        <div class="benefit">✓ Mobile-friendly design</div>
+        <div class="benefit">✓ Easy customer access</div>
+
+      </div>
+
+      <p style="font-weight:800;color:var(--dark);">
+        Single page site starting A$299 for first year.
+        <br>
+        Renewal
+        <span style="color:var(--red);">60% OFF</span>.
+      </p>
+
+      <div class="promo-actions">
+
+        <a
+          class="btn btn-dark"
+          href="https://wa.me/61342361236"
+          target="_blank">
+          BUILD MY WEBSITE
+        </a>
+
+        <a
+          class="btn btn-gold"
+          href="https://technizen.com.au/pay299"
+          target="_blank">
+          Get this template
+        </a>
+
+        <a
+          class="btn btn-outline"
+          href="https://technizen.com.au/promo"
+          target="_blank">
+          Browse other templates
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+  <div class="container footer-grid">
+
+    <div>
+
+      <h3>Midway Butchers</h3>
+
+      <p>
+        Your local butcher in South Innisfail,
+        Queensland, providing quality meat for everyday
+        cooking and local families.
+      </p>
+
+    </div>
+
+    <div>
+
+      <h3>Quick Links</h3>
+
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#products">Our Range</a>
+        <a href="#quality">Quality</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+    </div>
+
+    <div>
+
+      <h3>Contact</h3>
+
+      <div class="footer-links">
+
+        <a href="tel:+61740611688">
+          (07) 4061 1688
+        </a>
+
+        <a href="mailto:admin@midwaybutchers.com.au">
+          admin@midwaybutchers.com.au
+        </a>
+
+        <a href="#contact">
+          150 Mourilyan Rd, South Innisfail QLD 4860
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="footer-bottom" id="7lbpme">
+
+      This sample website was developed by
+      <a href="https://technizen.in/">Technizen Solutions</a>.
+
+      <br><br>
+
+      Want a website like this for your business?
+      Contact Technizen Solutions.
+
+      <br><br>
+
+      © 2026 Technizen Solutions · Sample Website Concept
+
+  </div>
+
+</footer>
+
+<!-- TECHNIZEN WHATSAPP -->
+<a
+  class="whatsapp"
+  href="https://wa.me/61342361236"
+  target="_blank"
+  aria-label="Contact Technizen Solutions on WhatsApp">
+  ☎
+</a>
+
+</body>
+</html>
